@@ -9,6 +9,13 @@ I build secure, automated delivery on AWS: Terraform-provisioned infrastructure,
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Lawrence_Nkum-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lawrence-nkum-554303247/)
 [![Email](https://img.shields.io/badge/Email-lawrencenkum67%40gmail.com-1D5C63?style=flat&logo=gmail&logoColor=white)](mailto:lawrencenkum67@gmail.com)
 
+### Currently Building
+
+**Highly Available Multi-Tier Web App on AWS with Terraform** · [View repo →](https://github.com/lawrencenkum/terraform-aws-multitier-webapp)  
+`Terraform` `AWS VPC` `ALB` `Auto Scaling` `IAM` `SSM`
+- Custom VPC with public and private subnets across **2 Availability Zones**, built and documented phase by phase
+- Every change goes through a pull request: version-pinned providers, drift tested, resources destroyed after each session
+- **Progress:** Phase 2 of 9 complete ✅ · next: variables and outputs
 ---
 
 ### Certifications
