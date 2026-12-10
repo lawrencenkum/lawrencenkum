@@ -9,13 +9,6 @@ I build secure, automated delivery on AWS: Terraform-provisioned infrastructure,
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Lawrence_Nkum-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lawrence-nkum-554303247/)
 [![Email](https://img.shields.io/badge/Email-lawrencenkum67%40gmail.com-1D5C63?style=flat&logo=gmail&logoColor=white)](mailto:lawrencenkum67@gmail.com)
 
-### Currently Building
-
-**Highly Available Multi-Tier Web App on AWS with Terraform** · [View repo →](https://github.com/lawrencenkum/terraform-aws-multitier-webapp)  
-`Terraform` `AWS VPC` `ALB` `Auto Scaling` `IAM` `SSM`
-- Custom VPC with public and private subnets across **2 Availability Zones**, built and documented phase by phase
-- Every change goes through a pull request: version-pinned providers, drift tested, resources destroyed after each session
-- **Progress:** Phase 2 of 9 complete ✅ · next: variables and outputs
 ---
 
 ### Certifications
@@ -28,7 +21,40 @@ I build secure, automated delivery on AWS: Terraform-provisioned infrastructure,
 
 ---
 
+### Core Competencies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,githubactions,git,github&theme=dark" alt="AWS, Terraform, Docker, Kubernetes, GitHub Actions, Git, GitHub" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,linux,ubuntu,bash,python,vim&theme=dark" alt="Prometheus, Grafana, Linux, Ubuntu, Bash, Python, Vim" />
+</p>
+
+| Area | Tools |
+|---|---|
+| Cloud & Infrastructure as Code | AWS (EC2, S3, IAM, VPC, EKS, RDS, Lambda) · Terraform |
+| CI/CD & GitOps | Git · GitHub Actions · Argo CD |
+| Containers & Orchestration | Docker · Docker Compose · Kubernetes · Helm |
+| DevSecOps & Supply-Chain Security | Trivy · Syft · Cosign · Harbor · Kyverno · Falco · SonarQube |
+| Observability | Prometheus · Grafana · Amazon CloudWatch |
+| Networking | TCP/IP · DNS · HTTP/HTTPS · SSH · WAF · DDoS protection |
+| Linux & Scripting | Linux (Ubuntu) · Bash · Python |
+
+---
+
 ### Featured Projects
+
+#### Currently Building
+
+[![Currently Building](https://img.shields.io/badge/CURRENTLY_BUILDING-MULTI--TIER_WEB_APP_ON_AWS-C0392B?style=for-the-badge&labelColor=3A3A3A&logo=terraform&logoColor=white)](https://github.com/lawrencenkum/terraform-aws-multitier-webapp)
+[![Progress](https://img.shields.io/badge/PROGRESS-PHASE_2_OF_9-C0392B?style=for-the-badge&labelColor=3A3A3A&logo=githubactions&logoColor=white)](https://github.com/lawrencenkum/terraform-aws-multitier-webapp)
+
+**[Highly Available Multi-Tier Web App on AWS with Terraform](https://github.com/lawrencenkum/terraform-aws-multitier-webapp)**  
+`Terraform` `AWS VPC` `ALB` `Auto Scaling` `IAM` `SSM`
+- Custom VPC with public and private subnets across **2 Availability Zones**, built and documented phase by phase
+- Every change through a pull request: version-pinned providers, drift tested, resources destroyed after each session
+- **Next:** variables and outputs, NAT gateways, security groups and IAM, load balancer, Auto Scaling
+
+#### Completed
 
 **GitOps CI/CD Pipeline for Microservices on Amazon EKS**  
 `AWS EKS` `Terraform` `GitHub Actions` `Argo CD` `Prometheus`
@@ -69,19 +95,5 @@ Select a course to view its certificate.
 
 ---
 
-### Technical Skills
-
-| Area | Tools |
-|---|---|
-| Cloud & IaC | AWS (EC2, S3, IAM, VPC, EKS, RDS, Lambda) · Terraform |
-| CI/CD & GitOps | Git · GitHub Actions · Argo CD |
-| Containers | Docker · Docker Compose · Kubernetes · Helm |
-| Networking | TCP/IP · DNS · HTTP/HTTPS · SSH · WAF · DDoS protection |
-| DevSecOps | Trivy · Syft · Cosign · Harbor · Kyverno · Falco · SonarQube |
-| Observability | Prometheus · Grafana · Amazon CloudWatch |
-| Linux & scripting | Linux (Ubuntu) · Bash · Python |
-
----
-
-**Open to:** Junior DevOps, Cloud and Platform Engineering roles in Germany  
+**Open to:** Junior DevOps, Cloud and Platform Engineering roles: on-site, hybrid or remote, in Germany and beyond  
 **Languages:** English (native) · German (B1, studying towards B2)
