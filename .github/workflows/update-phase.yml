@@ -1,0 +1,36 @@
+name: Update current phase
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # daily, 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  PROJECT_README: https://raw.githubusercontent.com/lawrencenkum/terraform-aws-multitier-webapp/main/README.md
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync phase from project README
+        run: python .github/scripts/update_phase.py "$PROJECT_README" README.md
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then
+            echo "Profile already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: update current building phase"
+          git push

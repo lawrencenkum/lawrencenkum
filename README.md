@@ -46,13 +46,13 @@ I build secure, automated delivery on AWS: Terraform-provisioned infrastructure,
 #### Currently Building
 
 [![Currently Building](https://img.shields.io/badge/CURRENTLY_BUILDING-MULTI--TIER_WEB_APP_ON_AWS-C0392B?style=for-the-badge&labelColor=3A3A3A&logo=terraform&logoColor=white)](https://github.com/lawrencenkum/terraform-aws-multitier-webapp)
-[![Progress](https://img.shields.io/badge/PROGRESS-PHASE_2_OF_9-C0392B?style=for-the-badge&labelColor=3A3A3A&logo=githubactions&logoColor=white)](https://github.com/lawrencenkum/terraform-aws-multitier-webapp)
+[![Progress](https://img.shields.io/badge/PROGRESS-PHASE_3_OF_9-C0392B?style=for-the-badge&labelColor=3A3A3A&logo=githubactions&logoColor=white)](https://github.com/lawrencenkum/terraform-aws-multitier-webapp)
 
 **[Highly Available Multi-Tier Web App on AWS with Terraform](https://github.com/lawrencenkum/terraform-aws-multitier-webapp)**  
 `Terraform` `AWS VPC` `ALB` `Auto Scaling` `IAM` `SSM`
 - Custom VPC with public and private subnets across **2 Availability Zones**, built and documented phase by phase
 - Every change through a pull request: version-pinned providers, drift tested, resources destroyed after each session
-- **Next:** variables and outputs, NAT gateways, security groups and IAM, load balancer, Auto Scaling
+- **Next:** NAT gateways, Security groups and IAM, Application Load Balancer, Launch template and Auto Scaling, Validation and failure testing, Documentation and improvements
 
 #### Completed
 
